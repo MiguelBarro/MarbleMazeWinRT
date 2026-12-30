@@ -176,7 +176,7 @@ private:
     void IntegrateSimulation(float deltaT);
     BOOL FindInitialCollisions(float deltaT);
     void HandleCollisions(float deltaT);
-    void Physics::CalculateCurrentRoomSize();
+    void CalculateCurrentRoomSize();
 };
 
 // Compute the intersection of a ray (Origin, Direction) with a triangle

@@ -20,7 +20,7 @@ SimpleSdkMesh::SimpleSdkMesh() :
 {
 }
 
-HRESULT SimpleSdkMesh::Create(ID3D11Device3* device, WCHAR* filename)
+HRESULT SimpleSdkMesh::Create(ID3D11Device3* device,const WCHAR* filename)
 {
     Destroy();
 
