@@ -1,0 +1,14 @@
+namespace MarbleMaze
+{
+    [default_interface]
+    runtimeclass App : Windows.ApplicationModel.Core.IFrameworkView
+    {
+        App();
+    }
+
+    [default_interface]
+    runtimeclass MarbleMazeMain
+    {
+        MarbleMazeMain();
+    }
+}

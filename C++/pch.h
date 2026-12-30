@@ -32,7 +32,7 @@
 #include <mfreadwrite.h>
 #include <mfmediaengine.h>
 
-#include <XInput.h> 
+#include <XInput.h>
 
 #include <stdio.h>
 #include <strsafe.h>
@@ -60,7 +60,7 @@
 #define ASSERT _ASSERTE
 
 #if defined(_DEBUG)
-// Examples: 
+// Examples:
 // DebugTrace(L"num = %4.2f\n", num);
 // DebugTrace(L"%s\n", str.c_str());
 static void DebugTrace(const wchar_t* format, ...)

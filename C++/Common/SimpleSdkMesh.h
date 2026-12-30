@@ -38,9 +38,9 @@ constexpr uint32_t INVALID_SAMPLER_SLOT = uint32_t(-1);
 //--------------------------------------------------------------------------------------
 template <typename T> bool IsErrorResource(T data)
 {
-    constexpr uint32_t ERROR_RESOURCE_VALUE = 1;
+    const T ERROR_RESOURCE_VALUE = (T)1;
 
-    return (data == (T)ERROR_RESOURCE_VALUE);
+    return (data == ERROR_RESOURCE_VALUE);
 }
 
 //--------------------------------------------------------------------------------------
@@ -248,7 +248,7 @@ class SimpleSdkMesh
 public:
     SimpleSdkMesh();
 
-    HRESULT Create(ID3D11Device3* device, WCHAR* filename);
+    HRESULT Create(ID3D11Device3* device, const WCHAR* filename);
     void Render(ID3D11DeviceContext* d3dContext, uint32_t diffuseSlot, uint32_t normalSlot, uint32_t specularSlot);
     void Destroy();
 
